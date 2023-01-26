@@ -1,5 +1,3 @@
-## Capçaleres dels mètodes i descripció
-
 static int mostrarIGestionarMenu(); 
 return opcioMenu;
 Mètode que serveix per mostrar el menú amb les diferents opcions que té el programa, i que retorna l’opció triada per l’usuari (1 = Jugar / 0 = Sortir).
