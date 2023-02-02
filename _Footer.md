@@ -1,0 +1,1 @@
+[Descripcio dels Mètodes](https://github.com/BitterKass/BuscaMines/wiki/Cap%C3%A7aleres-dels-m%C3%A8todes-i-descripci%C3%B3)
